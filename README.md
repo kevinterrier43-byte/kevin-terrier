@@ -9,16 +9,14 @@ I'm a Chicago-based product and data analyst with 5+ years of experience buildin
 - **Data:** SQL, SQL Server, Python, Pandas, dbt, Snowflake, Databricks, Azure, data modeling, data quality and reconciliation
 - **Analytics & BI:** Tableau, Excel, KPI development, A/B testing, dashboard development, BI governance
 - **Applied AI:** agent workflow design, prompt and context engineering, LLM output validation, cross-model review, human-in-the-loop approval
-- **AI platforms:** Perplexity (Computer, Comet, Model Council), Claude, ChatGPT, Copilot
+- **AI platforms:** Claude (Projects, Skills), Perplexity (Computer, Comet, Model Council), ChatGPT, Copilot
 - **Product & delivery:** requirements gathering, roadmapping, backlog prioritization, UAT, Agile/Scrum, Jira
 
-### Featured projects
+### Featured project
 
-**[AI Job Search & Outreach Assistant](https://github.com/kevinterrier43-byte/ai-job-search-assistant)**: an AI agent workflow that screens job postings against my background and preferences, tailors applications, and drafts referral outreach, with source grounding, cross-model review, and human approval before anything is sent. In one company audit it narrowed ~500 postings to 3 worth applying to.
+**[Theo: AI career-coach agent](https://github.com/kevinterrier43-byte/theo-career-agent)**: an AI agent I designed on Claude to run my job search. Eight workflow skills cover role search, resume tailoring, application prefill, and networking outreach. Everything is grounded in one source of truth, with accuracy rules and a human approval gate before anything is sent or submitted. Started on Perplexity in October 2026 and rebuilt from scratch on Claude in December 2026.
 
-**[Personal AI Educator](https://github.com/kevinterrier43-byte/personal-ai-educator)**: an AI tutor I designed for how I learn. I type a topic and take handwritten notes while it runs a structured course with knowledge checks and feedback. It finishes with a one-page cheat sheet I print and keep. Built as a ChatGPT Project grounded in my own notes and learning-assessment results.
-
-**[AI Cheat Sheet Generator](https://github.com/kevinterrier43-byte/ai-cheat-sheet-generator)**: a Python tool that turns any topic into a designed, printable PDF cheat sheet. Gemini returns schema-validated JSON (Pydantic) with automatic model fallback, while code owns the layout and page fitting (Jinja2, Playwright).
+Theo is one of a few personal AI assistants I run, alongside **Curie**, a personal tutor built around how I learn, and **Serena**, a personal stylist. I'm currently adding a feedback loop to all three so I can rate outputs and improve the instructions over time.
 
 ### Currently building
 
