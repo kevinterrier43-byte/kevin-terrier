@@ -9,14 +9,18 @@ I'm a Chicago-based product and data analyst with 5+ years of experience buildin
 - **Data:** SQL, SQL Server, Python, Pandas, dbt, Snowflake, Databricks, Azure, data modeling, data quality and reconciliation
 - **Analytics & BI:** Tableau, Excel, KPI development, A/B testing, dashboard development, BI governance
 - **Applied AI:** agent workflow design, prompt and context engineering, LLM output validation, cross-model review, human-in-the-loop approval
-- **AI platforms:** Claude (Projects, Skills), Perplexity (Computer, Comet, Model Council), ChatGPT, Copilot
+- **AI platforms:** Claude (Projects, Skills), ChatGPT (Projects, agent mode), Perplexity (Computer, Comet, Model Council), Copilot
 - **Product & delivery:** requirements gathering, roadmapping, backlog prioritization, UAT, Agile/Scrum, Jira
 
-### Featured project
+### Featured: my personal AI assistants
 
-**[Theo: AI career-coach agent](https://github.com/kevinterrier43-byte/theo-career-agent)**: an AI agent I designed on Claude to run my job search. Eight workflow skills cover role search, resume tailoring, application prefill, and networking outreach. Everything is grounded in one source of truth, with accuracy rules and a human approval gate before anything is sent or submitted. Started on Perplexity in October 2026 and rebuilt from scratch on Claude in December 2026.
+Three AI assistants I designed and use every day, each grounded in my own data, with clear source-of-truth rules and me making the final call. I'm currently adding a feedback loop to all three so I can rate outputs and improve the instructions over time.
 
-Theo is one of a few personal AI assistants I run, alongside **Curie**, a personal tutor built around how I learn, and **Serena**, a personal stylist. I'm currently adding a feedback loop to all three so I can rate outputs and improve the instructions over time.
+**[Theo: career coach](https://github.com/kevinterrier43-byte/theo-career-agent)** (Claude): runs my job search. Eight workflow skills cover role search, resume tailoring, application prefill, and networking outreach, with accuracy rules and a human approval gate before anything is sent or submitted. Started on Perplexity in October 2026 and rebuilt from scratch on Claude in December 2026.
+
+**[Curie: personal tutor](https://github.com/kevinterrier43-byte/curie-ai-tutor)** (ChatGPT): I type a topic and it teaches a structured course built around how I learn, with knowledge checks and feedback, then compresses everything into a one-page cheat sheet I print and keep.
+
+**[Serena: personal stylist](https://github.com/kevinterrier43-byte/serena-ai-stylist)** (ChatGPT): recommends and shops for clothes grounded in my own clothing list and fit notes, with source labels so its suggestions never get confused with what I actually own.
 
 ### Currently building
 
