@@ -12,15 +12,17 @@ I'm a Chicago-based product and data analyst with 5+ years of experience buildin
 - **AI platforms:** Claude (Projects, Skills), ChatGPT (Projects, agent mode), Perplexity (Computer, Comet, Model Council), Copilot
 - **Product & delivery:** requirements gathering, roadmapping, backlog prioritization, UAT, Agile/Scrum, Jira
 
-### Featured: my personal AI assistants
+### Featured: Personal AI Assistants
 
-Three AI assistants I designed and use every day, each grounded in my own data, with clear source-of-truth rules and me making the final call. I'm currently adding a feedback loop to all three so I can rate outputs and improve the instructions over time.
+Three personal AI assistants I designed to solve recurring problems in everyday life. Each is grounded in relevant personal reference data, with clear source-of-truth rules and human oversight. I designed their workflows and data structures using existing AI platforms rather than building the underlying model or runtime.
 
-**[Theo: career coach](https://github.com/kevinterrier43-byte/theo-career-agent)** (Claude): runs my job search. Eight workflow skills cover role search, resume tailoring, application prefill, and networking outreach, with accuracy rules and a human approval gate before anything is sent or submitted. Started on Perplexity in October 2026 and rebuilt from scratch on Claude in December 2026.
+**[Theo — career agent](https://github.com/kevinterrier43-byte/theo-career-agent)** (Claude): six modular workflows spanning role discovery, resume creation and tailoring, application staging, outreach and follow-up. Focus: workflow orchestration, source-of-truth management and human approval.
 
-**[Curie: personal tutor](https://github.com/kevinterrier43-byte/curie-ai-tutor)** (ChatGPT): I type a topic and it teaches a structured course built around how I learn, with knowledge checks and feedback, then compresses everything into a one-page cheat sheet I print and keep.
+**[Curie — personal tutor](https://github.com/kevinterrier43-byte/curie-ai-tutor)** (ChatGPT): structured curricula, hands-on technical labs, learner attempts and feedback, guided projects and printable reference sheets. Focus: personalization and adaptive learning.
 
-**[Serena: personal stylist](https://github.com/kevinterrier43-byte/serena-ai-stylist)** (ChatGPT): recommends clothes grounded in my own clothing list and fit notes, with source labels so its suggestions never get confused with what I actually own.
+**[Serena — personal stylist](https://github.com/kevinterrier43-byte/serena-ai-stylist)** (ChatGPT): grounded clothing and sizing recommendations using personal references, explicit source labels and uncertainty handling. Focus: preference modeling and data provenance.
+
+Each project includes architecture, documented design trade-offs, examples and an evaluation starter. Formal evaluation results are pending.
 
 ### Currently building
 
